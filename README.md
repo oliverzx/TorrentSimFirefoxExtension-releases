@@ -4,7 +4,7 @@ This repository is the public distribution channel for signed Firefox extension 
 
 ## Install
 
-Download `torrentsimext.xpi` from the [latest release](https://github.com/oliverzx/TorrentSimFirefoxExtension/releases/latest) and install it in Firefox. Firefox checks the published update manifest automatically after installation.
+Download `torrentsimext.xpi` from the [latest release](https://github.com/oliverzx/TorrentSimFirefoxExtension-releases/releases/latest) and install it in Firefox. Firefox checks the published update manifest automatically after installation.
 
 The extension is self-distributed as an unlisted Mozilla add-on. Mozilla signs the XPI; AMO does not host a public listing. Releases are built from the private source repository and published here.
 
